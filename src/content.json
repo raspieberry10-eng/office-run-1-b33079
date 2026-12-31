@@ -1,0 +1,120 @@
+{
+  "brand": "HomeNurse Connect",
+  "tagline": "Home nursing, booked around your family’s day.",
+  "theme": "emerald",
+  "notice": "",
+  "hero": {
+    "title": "Book a nurse visit without leaving home",
+    "text": "Send a request with the care you need, your preferred nurse, date and time, and the care team will check availability and follow up. One simple form starts the conversation, and a person on the care team stays with you through the process.",
+    "cta": "Book a nurse visit"
+  },
+  "highlights": [
+    {
+      "icon": "🧑‍⚕️",
+      "title": "Choose a preferred nurse",
+      "text": "Tell us who you would like to visit and the care team will check that nurse’s availability for your preferred date and time."
+    },
+    {
+      "icon": "🗓️",
+      "title": "Request your preferred time",
+      "text": "Share the date and time that suits the patient, and the team will confirm a visit slot that works for everyone."
+    },
+    {
+      "icon": "💬",
+      "title": "A care team that follows up",
+      "text": "Every request is reviewed by the care team, who contact you using the phone number or email you provide."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🏠",
+      "title": "Nurse visits at home",
+      "text": "Request a nurse visit for care at home and choose the service needed from the booking form."
+    },
+    {
+      "icon": "🩺",
+      "title": "Care assessment request",
+      "text": "Not sure what kind of visit is right? Send a care assessment request and the team will discuss the care needed at home."
+    },
+    {
+      "icon": "🧑‍⚕️",
+      "title": "Preferred nurse selection",
+      "text": "If the patient has a preferred nurse, include the name in the booking form and the team will check availability."
+    },
+    {
+      "icon": "📅",
+      "title": "Flexible visit requests",
+      "text": "Tell us the preferred visit date and time, and the care team will match the request with an available nurse."
+    },
+    {
+      "icon": "👨‍👩‍",
+      "title": "Family and caregiver support",
+      "text": "Families and caregivers can send requests on behalf of a patient and stay informed through the contact details provided."
+    },
+    {
+      "icon": "📋",
+      "title": "Clear request status",
+      "text": "The care team tracks each request and sets its status, so you know where your booking or assessment stands."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Send your request",
+      "text": "Complete the Book a nurse visit form with the patient’s details, service needed, preferred nurse, date, time and email for confirmation."
+    },
+    {
+      "title": "The care team checks availability",
+      "text": "The care team reviews your request against nurse availability and contacts you to confirm the visit details."
+    },
+    {
+      "title": "The nurse visit goes ahead",
+      "text": "Once confirmed, the nurse visits at the agreed time, and the care team keeps the request status up to date."
+    }
+  ],
+  "about": {
+    "title": "Home nursing with a clear, human process",
+    "paragraphs": [
+      "HomeNurse Connect makes it simpler to arrange nursing care at home. You send one request, the care team reviews it, and you hear back from a person who can confirm the details with you.",
+      "The booking process is supported by separate services for users, scheduling and nurse availability, which helps the team keep requests accurate and organised. Every request is handled by the care team, who set the status and follow up with the patient or family."
+    ],
+    "values": [
+      {
+        "icon": "🤝",
+        "title": "Care first",
+        "text": "Every request is reviewed by a person on the care team before a visit is confirmed."
+      },
+      {
+        "icon": "📋",
+        "title": "Clarity",
+        "text": "We ask only for the details needed to understand the care request and follow up."
+      },
+      {
+        "icon": "🗓️",
+        "title": "Respect for your time",
+        "text": "You tell us your preferred date and time, and the team works with nurse availability to match it."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I book a nurse visit?",
+      "a": "Use the Book a nurse visit form to send the patient’s name, contact phone, service needed, preferred nurse, preferred date, preferred visit time and email. The care team reviews the request and contacts you to confirm the details."
+    },
+    {
+      "q": "Can I choose a preferred nurse?",
+      "a": "Yes. The booking form includes a Preferred nurse field, and the care team checks that nurse’s availability for your preferred date and time before confirming the visit."
+    },
+    {
+      "q": "How do I request a care assessment?",
+      "a": "Use the Request a care assessment form and share your name, phone, email, the care needed at home and your preferred contact method. The care team will follow up using the method you choose."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "The care team reviews your request, checks nurse availability and sets its status. You will be contacted using the phone number or email you provided to confirm the next step."
+    }
+  ],
+  "contact": {
+    "title": "Talk to the care team",
+    "text": "Send a request through either form and the care team will follow up using the contact details you provide."
+  }
+}
