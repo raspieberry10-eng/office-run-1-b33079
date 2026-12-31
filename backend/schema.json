@@ -1,0 +1,228 @@
+{
+  "title": "Home Nursing Booking",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "nurses",
+      "label": "Our nurses",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Nurse profile",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "specialty",
+          "label": "Specialty",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "General nursing care",
+            "Post-operative care",
+            "Elderly care",
+            "Pediatric care",
+            "Wound care",
+            "Palliative care"
+          ]
+        },
+        {
+          "name": "credentials",
+          "label": "Verified credentials",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "languages",
+          "label": "Languages spoken",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "availability",
+          "label": "Typical availability",
+          "type": "choice",
+          "required": false,
+          "options": [
+            "Weekday mornings",
+            "Weekday afternoons",
+            "Weekday evenings",
+            "Weekends"
+          ]
+        }
+      ],
+      "seed": [
+        {
+          "name": "Nurse 1",
+          "credentials": "Registered nurse, verified licence",
+          "languages": "Local language"
+        },
+        {
+          "name": "Nurse 2",
+          "credentials": "Registered nurse, verified licence",
+          "languages": "Local language"
+        },
+        {
+          "name": "Nurse 3",
+          "credentials": "Registered nurse, verified licence",
+          "languages": "Local language"
+        },
+        {
+          "name": "Nurse 4",
+          "credentials": "Registered nurse, verified licence",
+          "languages": "Local language"
+        }
+      ]
+    },
+    {
+      "name": "services",
+      "label": "Nursing services",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Service",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "visittype",
+          "label": "Visit type",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "Single visit",
+            "Recurring visits",
+            "Home assessment"
+          ]
+        },
+        {
+          "name": "durationhours",
+          "label": "Typical duration (hours)",
+          "type": "number",
+          "required": false
+        },
+        {
+          "name": "description",
+          "label": "What the visit includes",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "seed": [
+        {
+          "name": "General nursing visit",
+          "description": "Routine nursing check and care at home."
+        },
+        {
+          "name": "Post-operative care visit",
+          "description": "Dressing changes and recovery monitoring after surgery."
+        },
+        {
+          "name": "Wound dressing",
+          "description": "Cleaning and dressing of a wound by a nurse."
+        },
+        {
+          "name": "Elderly care visit",
+          "description": "Support with daily care, medication reminders and mobility."
+        }
+      ]
+    },
+    {
+      "name": "bookings",
+      "label": "Book a nurse visit",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "patient",
+          "label": "Patient name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Contact phone",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "service",
+          "label": "Service needed",
+          "type": "ref",
+          "required": true,
+          "from": "services"
+        },
+        {
+          "name": "nurse",
+          "label": "Preferred nurse",
+          "type": "ref",
+          "required": false,
+          "from": "nurses"
+        },
+        {
+          "name": "date",
+          "label": "Preferred date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Preferred visit time",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email (for a confirmation)",
+          "type": "email",
+          "required": false
+        }
+      ],
+      "seed": []
+    },
+    {
+      "name": "assessments",
+      "label": "Request a care assessment",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": false
+        },
+        {
+          "name": "careneeded",
+          "label": "Care needed at home",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "preferredcontact",
+          "label": "Preferred contact method",
+          "type": "choice",
+          "required": false,
+          "options": [
+            "Phone call",
+            "Text message",
+            "Email"
+          ]
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
